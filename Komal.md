@@ -1,0 +1,1 @@
+**Komal (System Analyst)** – Alongside Lewis, I will be responsible for analysing, modelling, designing and gathering documents. I would have also have to make sure that GitHub is kept neat and tidy. One thing we will both work on as a pair is the creating of the UML class diagram. 
