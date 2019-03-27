@@ -1,0 +1,1 @@
+**Lewis (System Analyst)** – As a system analyst, I will be in a role of making sure the developers code is what we will need to make the system work based on the use case diagrams and other diagrams and making sure the code is kept in an organised manor so the all the team can access it as and when they need to. Making sure branches no longer used are deleted to remove clutter.
